@@ -1,0 +1,10 @@
+%!PS
+% Negative control: same file ops WITHOUT the CVE-2026-125396 chain (no path_control zeroing)
+/W false def /E (none) def /R (none) def /RE (none) def
+{ (/tmp/blume_ctl_u2s.txt) (w) file closefile /W true def } stopped { $error /errorname get 64 string cvs /E exch def } if
+{ /f (/usr/bin/gs_wrap) (r) file def f 64 string readstring pop /R exch def f closefile } stopped { $error /errorname get 64 string cvs /RE exch def } if
+/Helvetica findfont 14 scalefont setfont
+60 720 moveto (CTL_WRITE=) show W 32 string cvs show ( E=) show E show
+60 700 moveto (CTL_READ=) show R length 32 string cvs show ( E=) show RE show
+showpage
+quit
