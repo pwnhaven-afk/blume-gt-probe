@@ -5,3 +5,5 @@ WIM cyclic directory chain test set (7-Zip 16.02-26.03 CDatabase::ParseDirItem r
 - wimcyc_c8m.zip: DirSize=8MiB -> ~80.6k depth -> local 7zz 23.01 SIGSEGV rc=139 (arm64 + x86_64)
 - wimcyc_c16m.zip: DirSize=16MiB -> ~161k depth -> local SIGSEGV rc=139
 All WIM content served at .zip URL (content-sniffed).
+- wimcyc_c4m.zip: self-loop, DirSize=4MiB -> ~40k depth -> local 7zz rc=139? (measured below)
+- wimcyc_nc8m.zip: SAME DirSize=8MiB but SubdirOffset=0 (no cycle) -> same-size non-cyclic control
