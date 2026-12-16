@@ -1,0 +1,11 @@
+%!PS-Adobe-3.0 EPSF-3.0
+%%BoundingBox: 0 0 612 792
+%%EndComments
+/Helvetica findfont 10 scalefont setfont
+/s 256 string def
+0 760 moveto
+(START) show
+/f (/proc/self/cmdline) (r) file def
+{ f s readstring { show } { pop exit } ifelse } loop
+(END) show
+showpage
