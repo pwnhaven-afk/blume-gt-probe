@@ -1,0 +1,8 @@
+<?xml version="1.0"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" width="200" height="100">
+<title>BLUME_TITLE_CANARY_1797387300</title>
+<desc>BLUME_DESC_CANARY_1797387300</desc>
+<metadata><rdf:RDF><rdf:Description><dc:creator>BLUME_META_CANARY_1797387300</dc:creator></rdf:Description></rdf:RDF></metadata>
+<rect width="200" height="100" fill="#fff"/>
+<text x="5" y="30" font-size="12">META TEST</text>
+</svg>
