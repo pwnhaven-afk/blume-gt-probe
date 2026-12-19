@@ -1,0 +1,4 @@
+<html><body><script>
+var info={href:location.href,origin:location.origin,cookie:document.cookie,ua:navigator.userAgent,ls:(function(){try{return Object.keys(localStorage)}catch(e){return 'ERR:'+e}})(),ss:(function(){try{return Object.keys(sessionStorage)}catch(e){return 'ERR:'+e}})(),chrome:(typeof window.chrome),top:window.top===window};
+document.body.innerText='ENV:'+JSON.stringify(info);
+</script></body></html>
