@@ -1,0 +1,4 @@
+%!PS
+/Helvetica findfont 24 scalefont setfont
+72 700 moveto (XPS-NAME-PROBE) show
+showpage
